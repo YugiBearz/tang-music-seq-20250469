@@ -1,0 +1,5 @@
+sim_music
+*.vcd
+fpga/impl/
+*.bak
+*.log
