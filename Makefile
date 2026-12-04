@@ -11,7 +11,7 @@ sim:
 	$(VVP) sim_music
 
 lint:
-	$(VERILATOR) --lint-only -Wall $(SRCS)
+	$(VERILATOR) --lint-only -Wall -Wno-MULTITOP $(SRCS)
 
 clean:
 	rm -f sim_music *.vcd

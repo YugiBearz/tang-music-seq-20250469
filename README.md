@@ -36,7 +36,7 @@ Secuenciador musical programable de 8 notas con generador de frecuencias reales 
 ## Estado de Avance
 - [x] Estructura inicial del proyecto, mapa de pines y tabla musical
 - [x] Módulos de acondicionamiento (`sync2ff.v`, `debounce.v`) y generador de tonos (`tone_gen.v`)
-- [ ] Secuenciador `melody_seq.v` (RAM 8 notas, FSM `REC`/`PLAY`, ROM `DEMO`)
-- [ ] Testbench (`tb_music.v`), simulación `iverilog` y linter `verilator`
+- [x] Secuenciador `melody_seq.v` (RAM 8 notas, FSM `REC`/`PLAY`, ROM `DEMO`)
+- [x] Testbench (`tb_music.v`), simulación `iverilog` y linter `verilator`
 - [ ] Integración física (`tang_music_top.v`), restricciones Gowin (`.cst`, `.sdc`) y bitstream `.fs`
 - [ ] Bitácora `AI_LOG.md` y tabla final de commits
