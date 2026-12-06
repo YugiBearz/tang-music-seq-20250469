@@ -1,0 +1,50 @@
+// ============================================================================
+// Proyecto Final — TangSynth-8 (Secuenciador Musical en FPGA)
+// Tarjeta: Sipeed Tang Primer 25K (GW5A-LV25MG121)
+// ============================================================================
+
+IO_LOC "sys_clk" E2;
+IO_PORT "sys_clk" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+
+IO_LOC "btn_rst_n" G5;
+IO_PORT "btn_rst_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC "btn_rec" F5;
+IO_PORT "btn_rec" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+
+IO_LOC "sw_play" H8;
+IO_PORT "sw_play" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+
+IO_LOC "sw_demo" H7;
+IO_PORT "sw_demo" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+
+IO_LOC "sw_note[3]" C11;
+IO_PORT "sw_note[3]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC "sw_note[2]" B11;
+IO_PORT "sw_note[2]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC "sw_note[1]" D11;
+IO_PORT "sw_note[1]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC "sw_note[0]" G11;
+IO_PORT "sw_note[0]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+
+IO_LOC "led_note[3]" A11;
+IO_PORT "led_note[3]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC "led_note[2]" E11;
+IO_PORT "led_note[2]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC "led_note[1]" K11;
+IO_PORT "led_note[1]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC "led_note[0]" L5;
+IO_PORT "led_note[0]" IO_TYPE=LVCMOS33 DRIVE=8;
+
+IO_LOC "led_count[2]" E10;
+IO_PORT "led_count[2]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC "led_count[1]" L11;
+IO_PORT "led_count[1]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC "led_count[0]" A10;
+IO_PORT "led_count[0]" IO_TYPE=LVCMOS33 DRIVE=8;
+
+IO_LOC "led_beat" C10;
+IO_PORT "led_beat" IO_TYPE=LVCMOS33 DRIVE=8;
+
+IO_LOC "buzzer_out" B10;
+IO_PORT "buzzer_out" IO_TYPE=LVCMOS33 DRIVE=16;
