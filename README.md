@@ -39,7 +39,7 @@ Secuenciador musical programable de 8 notas con generador de frecuencias reales 
 - [x] Secuenciador `melody_seq.v` (RAM 8 notas, FSM `REC`/`PLAY`, ROM `DEMO`)
 - [x] Testbench (`tb_music.v`), simulación `iverilog` y linter `verilator`
 - [x] Integración física (`tang_music_top.v`), restricciones Gowin (`.cst`, `.sdc`) y bitstream `.fs`
-- [ ] Bitácora `AI_LOG.md` y tabla final de commits
+- [x] Bitácora `AI_LOG.md` y tabla final de commits
 
 ### Guía de Conexión Física (DIP Switches y Buzzer Pasivo)
 - **Entradas Activo-ALTO (`PULL_MODE=DOWN`, conectar a `3.3V`):** `sw_note[3:0]`, `sw_play` (`H8`), `sw_demo` (`H7`) y `btn_rec` (`F5`). Si usas DIP switch en `F5`, pásalo a `ON` (`0→1`) para grabar una nota y regrésalo a `OFF`.
